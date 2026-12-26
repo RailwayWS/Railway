@@ -4,7 +4,6 @@
 
 .solutions_grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: var(--space-4);
 }
 
@@ -46,6 +45,7 @@
 
 .solutions_card p {
   margin: 0;
+  max-width: 65ch;
   color: var(--text-secondary);
   line-height: 1.65;
 }
@@ -53,10 +53,6 @@
 @media (max-width: 780px) {
   .solutions {
     padding-left: 46px;
-  }
-
-  .solutions_grid {
-    grid-template-columns: 1fr;
   }
 }
 

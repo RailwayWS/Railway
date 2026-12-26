@@ -5,7 +5,6 @@ const INTERESTS = [
     { id: "backend", label: "Back-end / API development" },
     { id: "fullstack", label: "Full-stack web application" },
     { id: "ecommerce", label: "Custom eCommerce" },
-    { id: "dashboards", label: "Admin Dashboards / Client Portals" },
 ];
 
 const CATEGORIES = [
