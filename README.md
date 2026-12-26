@@ -137,7 +137,7 @@ src/
     MobileNav.jsx/.css     bottom tab bar (mobile), scroll-spy active state
     Hero.jsx/.css          hero + "growth.jsx" code panel
     Process.jsx/.css       5-stage process, station markers
-    Solutions.jsx/.css     NEW — dashboards / eCommerce systems
+    Solutions.jsx/.css     NEW — eCommerce systems
     Services.jsx/.css      3 flip cards (Performance / SEO / Responsiveness)
     Work.jsx/.css          NEW — selected work / portfolio
     TechMarquee.jsx/.css   NEW — infinite tech-stack marquee

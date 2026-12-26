@@ -2,23 +2,6 @@ import "./Solutions.css";
 
 const SOLUTIONS = [
     {
-        name: "Admin dashboards",
-        desc: "Take full control of your platform. We build secure, bespoke admin interfaces that make managing your site's content and complex data fast, intuitive, and genuinely easy.",
-        icon: (
-            <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-            >
-                <rect x="3.5" y="3.5" width="7.5" height="10" rx="1.6" />
-                <rect x="13" y="3.5" width="7.5" height="6" rx="1.6" />
-                <rect x="13" y="11.5" width="7.5" height="9" rx="1.6" />
-                <rect x="3.5" y="15.5" width="7.5" height="5" rx="1.6" />
-            </svg>
-        ),
-    },
-    {
         name: "Custom eCommerce",
         desc: "A flawless shopping experience from the first click to the final delivery. We create beautiful, easy-to-use stores with safe checkouts and accurate stock, so your customers always leave happy.",
         icon: (
